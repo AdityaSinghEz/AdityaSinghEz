@@ -3,9 +3,9 @@
 CS student building Android, web and data/telemetry tools.
 
 ## Featured projects
-- **[PS Review](https://github.com/AdityaSinghEz/showdown-extension)**: browser extension that grades your Pokemon Showdown games like a chess engine review (TypeScript, 458 tests)
+- **[RotomReview](https://github.com/AdityaSinghEz/RotomReview)**: browser extension that grades your Pokemon Showdown games like a chess engine review (TypeScript, 458 tests)
 - **[AeroTrack](https://github.com/AdityaSinghEz/AeroTrack)**: Android AR app that identifies aircraft through your camera (Kotlin, Jetpack Compose)
-- **[Chhaya](https://github.com/AdityaSinghEz/chhaya-frontend)**: map app showing where Delhi should plant trees first (React, Tailwind, GeoJSON)
+- **[Chhaya](https://github.com/chhaya-prometheus/chhaya-frontend-aws)**: map app showing where Delhi should plant trees first (React, Tailwind, GeoJSON)
 - **[GCS Dashboard](https://github.com/AdityaSinghEz/gcs-dashboard)**: JavaFX ground-control telemetry dashboard (Java)
 
 ## Stack
